@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MyApp016aRestApi</string>
+    <string name="title">Generátor programátorských vtipů</string>
+    <string name="next_joke">Další vtip</string>
+    <string name="share">Sdílet</string>
+    <string name="share_title">Sdílet vtip</string>
+    <string name="error_internet">Vtip se nepodařilo stáhnout. Zkontroluj připojení k internetu a zkus to znovu.</string>
+    <string name="error_data">Server poslal neplatná data. Zkus to znovu.</string>
+</resources>
